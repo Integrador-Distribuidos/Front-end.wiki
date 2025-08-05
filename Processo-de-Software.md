@@ -1,4 +1,3 @@
-<h1>Relatório do processo de software utilizado</h1>
 <p>A metodologia utilizada ao longo do desenvolvimento do projeto foi o Kanban, tendo em vista sua estrutura ágil que enfatiza a visualização do progresso do trabalho, a limitação do trabalho em andamento e a maximização do fluxo para melhorar a eficiência. O progresso do trabalho foi realizado utilizando a aba de projetos do GitHub, onde as tarefas foram listadas em cards e designadas para cada membro do grupo, que ao decorrer do projeto foram adicionadas e novas tarefas e descartadas as já realizadas.
 </p>
 
