@@ -1,8 +1,9 @@
-<h1>Backup automático do banco de dados</h1>
-
-<h2>Crie um arquivo <code>.bat</code> para realizar o backup do banco de dados:</h2>
-<h3>Usuários</h3>
-```
+Backup automático do banco de dados
+Crie um arquivo .bat para realizar o backup do banco de dados:
+Usuários
+bat
+Copiar
+Editar
 @echo off
 REM Diretório onde salvará o backup (mesmo do script)
 set BACKUP_DIR=%~dp0
@@ -22,10 +23,10 @@ REM Remove backups antigos
 forfiles /p "%BACKUP_DIR%" /s /m *.sql /d -5 /c "cmd /c del @path"
 
 @echo Backup criado em: %FILENAME% >> "%BACKUP_DIR%backup.log"
-```
-
-<h3>Pagamentos</h3>
-```
+Pagamentos
+bat
+Copiar
+Editar
 @echo off
 
 REM === CONFIGURAÇÕES DO BANCO DE DADOS ===
@@ -51,10 +52,10 @@ REM === REMOVE BACKUPS ANTIGOS (5 DIAS) ===
 forfiles /p "%BACKUP_DIR%" /s /m *.sql /d -5 /c "cmd /c del @path"
 
 @echo Backup criado em: %FILENAME% >> "%BACKUP_DIR%backup.log"
-```
-
-<h3>Lojas e Estoques</h3>
-```
+Lojas e Estoques
+bat
+Copiar
+Editar
 @echo off
 
 REM === CONFIGURAÇÕES DO BANCO DE DADOS ===
@@ -80,34 +81,41 @@ REM === REMOVE BACKUPS ANTIGOS (5 DIAS) ===
 forfiles /p "%BACKUP_DIR%" /s /m *.sql /d -5 /c "cmd /c del @path"
 
 @echo Backup criado em: %FILENAME% >> "%BACKUP_DIR%backup.log"
-```
+Configurar o Agendador de Tarefas (para cada serviço)
+Clicar em Criar Tarefa Básica
 
-<h3>Configurar o Agendador de Tarefas(para cada serviço)</h3>
-<OL>
-<LI>Clicar em Criar Tarefa Básica;</LI>
-<LI>Colocar o nome da Tarefa;</LI>
-<LI>Selecionar a Opção Diariamente;</LI>
-<LI>Definir o Dia de início, a hora em que o backup será feito e a cada dia que a
-ação será realizada;</LI>
-<LI>Marcar a opção Iniciar um Programa;</LI>
-<LI>Procurar e selecionar o Script do backup;</LI>
-<LI>Clicar no botão Concluir.</LI>
-</OL>
+Colocar o nome da Tarefa
 
-<h3>Configuração Adicional caso use Notebook</h3>
-<OL>
-<LI>Clicar com o botão direito na tarefa e em seguida Propriedades;</LI>
-<LI>Ir para a aba Condições;</LI>
-<LI>Desmarcar a opção “Iniciar a tarefa somente se o computador estiver ligado na
-rede elétrica".
-</OL>
+Selecionar a opção Diariamente
 
-<h3>Comando para realizar o backup</h3>
-<p>Usuários</p>
-<p>docker exec -t users_service_local_postgres pg_dump -U postgres users > users_backup.sql</p>
+Definir o dia de início, a hora em que o backup será feito e que ele seja repetido a cada dia
 
-<p>Pagamentos</p>
-<p>docker exec -t payments_service-db-1 pg_dump -U postgres pagamentos > pagamentos_backup.sql</p>
+Marcar a opção Iniciar um Programa
 
-<p>Lojas e Estoques</p>
-<p>docker exec -t stock pg_dump -U postgres postgres > estoques_backup.sql</p>
+Procurar e selecionar o script .bat do backup
+
+Clicar no botão Concluir
+
+Configuração adicional para notebooks
+Clique com o botão direito na tarefa e selecione Propriedades
+
+Vá para a aba Condições
+
+Desmarque a opção “Iniciar a tarefa somente se o computador estiver ligado na rede elétrica”
+
+Comando manual para realizar os backups
+Usuários
+bash
+Copiar
+Editar
+docker exec -t users_service_local_postgres pg_dump -U postgres users > users_backup.sql
+Pagamentos
+bash
+Copiar
+Editar
+docker exec -t payments_service-db-1 pg_dump -U postgres pagamentos > pagamentos_backup.sql
+Lojas e Estoques
+bash
+Copiar
+Editar
+docker exec -t stock pg_dump -U postgres postgres > estoques_backup.sql
