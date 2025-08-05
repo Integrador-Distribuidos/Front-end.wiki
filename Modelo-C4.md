@@ -1,6 +1,6 @@
 <h2>Contexto</h2>
 
-<img width="1200" height="500"  alt="C4 level1 drawio" src="https://github.com/user-attachments/assets/2995dc61-dc7f-4ef2-b7d9-c0d7ba202cbd" />
+<img width="766"  alt="C4 level1 drawio" src="https://github.com/user-attachments/assets/2995dc61-dc7f-4ef2-b7d9-c0d7ba202cbd" />
 
 
 <h2>Container</h2>
