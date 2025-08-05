@@ -51,18 +51,86 @@ Cada operação grava o estado anterior (`old_data`) e o novo (`new_data`) para 
 ### Exemplo de Registro
 
 ```json
+
 {
-  "id_stock": 3,
-  "operation": "update",
-  "old_data": {
-    "quantity": 10
-  },
+  "operation": "CREATE",
+  "id_product": 17,
+  "changed_by": 4,
   "new_data": {
-    "quantity": 5
+    "id_product": 17,
+    "id_stock": 17,
+    "name": "Notebook Acer Nitro V15",
+    "image": null,
+    "description": "Notebook gamer com alto desempenho para jogos e tarefas pesadas.",
+    "price": 4899.99,
+    "sku": "1002345678",
+    "category": "Informática",
+    "quantity": 10,
+    "creation_date": "2025-08-04",
+    "created_by": 4
   },
-  "changed_by": 42,
-  "date": "2025-08-05T14:33:12.456Z"
+  "id_product_audit": 22,
+  "old_data": null,
+  "date": "2025-08-04T04:54:27.512654+00:00"
 }
+
+{
+  "operation": "UPDATE",
+  "id_product": 2,
+  "changed_by": 4,
+  "new_data": {
+    "id_product": 2,
+    "id_stock": null,
+    "name": "Cafeteira Elétrica Mondial",
+    "image": "cafeteira_mondial.jpg",
+    "description": "Cafeteira com capacidade para 18 cafés, sistema corta-pingos e jarra de vidro.",
+    "price": 129.9,
+    "sku": "CAF-MON-001",
+    "category": "Eletrodomésticos",
+    "quantity": 50,
+    "creation_date": "2025-08-04",
+    "created_by": null
+  },
+  "id_product_audit": 20,
+  "old_data": {
+    "id_product": 2,
+    "id_stock": null,
+    "name": "Cafeteira Elétrica Mondial",
+    "image": "",
+    "description": "Cafeteira com capacidade para 18 cafés.",
+    "price": 139.9,
+    "sku": "CAF-MON-001",
+    "category": "Eletrodomésticos",
+    "quantity": 45,
+    "creation_date": "2025-08-03",
+    "created_by": null
+  },
+  "date": "2025-08-04T04:41:10.747762+00:00"
+}
+
+{
+  "operation": "DELETE",
+  "id_product": 23,
+  "changed_by": 2,
+  "new_data": null,
+  "id_product_audit": 72,
+  "old_data": {
+    "id_product": 23,
+    "id_stock": 15,
+    "name": "Notebook Acer Nitro V15",
+    "image": "product_23.jpeg",
+    "description": "Notebook gamer com processador Intel i7 de 13ª geração, 16GB RAM, SSD 512GB e placa de vídeo RTX 4050.",
+    "price": 4899.90,
+    "sku": "ACER-NITRO-V15-RTX",
+    "category": "Informática",
+    "quantity": 12,
+    "creation_date": "2025-08-04",
+    "created_by": 2
+  },
+  "date": "2025-08-04T13:18:54.722552+00:00"
+}
+
+
 ```
 
 ---
