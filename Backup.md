@@ -1,4 +1,4 @@
-```
+```bat
 @echo off
 REM === CONFIGURAÇÕES DO BANCO DE DADOS ===
 REM Preencha as variáveis abaixo antes de executar o script
