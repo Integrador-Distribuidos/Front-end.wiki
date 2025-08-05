@@ -1,6 +1,4 @@
 
-# Auditoria
-
 ### Objetivo
 
 O módulo de auditoria foi implementado para **registrar modificações nas operações sensíveis** envolvendo estoques, garantindo **rastreabilidade, segurança e transparência** das alterações feitas por diferentes usuários e serviços.
