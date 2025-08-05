@@ -37,7 +37,7 @@ class StockAudit(Base):
 * **UPDATE:** alteração nos dados como quantidade, local, status, etc.
 * **DELETE:** exclusões de estoques ou movimentações críticas.
 
-Cada operação grava o estado anterior (`old_data`) e o novo (`new_data`) para permitir comparações e rastreamento de mudanças.
+A operação **CREATE:** grava apenas o estado novo (`new_data`). A operação **UPDATE:** grava o estado anterior (`old_data`) e o novo (`new_data`) para permitir comparações e rastreamento de mudanças e a operação **DELETE:** grava o estado anterior (`old_data`).
 
 ---
 
