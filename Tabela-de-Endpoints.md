@@ -36,5 +36,4 @@
 |--------------------|------------|--------------------------|--------------------------|
 | /api/invoices/  | POST, GET| Cria e lista faturas    |201, 200|
 | /api/invoices/{id}/  | GET, PUT, PATCH, DELETE| Retorna, edita e deleta faturas    |201|
-| /api/invoices/{id}/  | GET, PUT, PATCH, DELETE| Retorna, edita e deleta faturas    |201|
 | /api/invoices/sales_report/ | GET | Retorna relatório de vendas | 200 |
