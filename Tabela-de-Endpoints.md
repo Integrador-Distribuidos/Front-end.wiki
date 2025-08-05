@@ -1,4 +1,5 @@
 <h2>Serviço de Usuários</h2>
+
 | Endpoint           | Método     | Descrição                |Código de Resposta        |
 |--------------------|------------|--------------------------|--------------------------|
 | /api/users/  | POST, GET| Cria e lista usuários    |201, 200|
