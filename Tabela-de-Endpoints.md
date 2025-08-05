@@ -29,3 +29,12 @@
 | /api/stocks/movements/  | POST, GET| Cria e lista movimentações de estoques    |201, 200|
 | /api/stocks/movements/{id}/  | GET| Retorna movimentação específica    |200|
 | /api/stocks/movements/product/{id}/  | GET| Retorna movimentação de um produto    |200|
+
+<h2>Serviço de Pagamentos</h2>
+
+| Endpoint           | Método     | Descrição                |Código de Resposta        |
+|--------------------|------------|--------------------------|--------------------------|
+| /api/invoices/  | POST, GET| Cria e lista faturas    |201, 200|
+| /api/invoices/{id}/  | GET, PUT, PATCH, DELETE| Retorna, edita e deleta faturas    |201|
+| /api/invoices/{id}/  | GET, PUT, PATCH, DELETE| Retorna, edita e deleta faturas    |201|
+| /api/invoices/sales_report/ | GET | Retorna relatório de vendas | 200 |
