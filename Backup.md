@@ -1,3 +1,6 @@
+<h1>Backup automático do banco de dados</h1>
+<h3>Configurar e Criar o Script(para cada serviço)</h3>
+
 ```bat
 @echo off
 REM === CONFIGURAÇÕES DO BANCO DE DADOS ===
@@ -36,5 +39,24 @@ REM Log da criação do backup
 echo Backup concluído: %FILENAME%
 pause
 
-
 ```
+
+<h3>Configurar o Agendador de Tarefas(para cada serviço)</h3>
+<OL>
+<LI>Clicar em Criar Tarefa Básica;</LI>
+<LI>Colocar o nome da Tarefa;</LI>
+<LI>Selecionar a Opção Diariamente;</LI>
+<LI>Definir o Dia de início, a hora em que o backup será feito e a cada dia que a
+ação será realizada;</LI>
+<LI>Marcar a opção Iniciar um Programa;</LI>
+<LI>Procurar e selecionar o Script do backup;</LI>
+<LI>Clicar no botão Concluir.</LI>
+</OL>
+
+<h3>Configuração Adicional caso use Notebook</h3>
+<OL>
+<LI>Clicar com o botão direito na tarefa e em seguida Propriedades;</LI>
+<LI>Ir para a aba Condições;</LI>
+<LI>Desmarcar a opção “Iniciar a tarefa somente se o computador estiver ligado na
+rede elétrica".
+</OL>
