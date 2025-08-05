@@ -7,7 +7,7 @@ O módulo de auditoria foi implementado para **registrar modificações nas oper
 
 ### Estrutura da Tabela de Auditoria
 As tabelas de auditoria armazenan os registros de auditoria relacionados a alterações nos dados de estoque, produtos, movimentações e etc.:
-Exemplo:
+* Exemplo:
 ```python
 class StockAudit(Base):
     __tablename__ = "stock_audit"
