@@ -26,12 +26,6 @@
   <LI><b>Experiência</b>: Essa etapa assegurou que as tarefas realizadas por um colaborador estavam de acordo com o esperado, já que os outros iriam revisá-la.</LI>
 </UL>
 
-<h3>Bloquear tarefas</h3>
-<UL>
-  <LI><b>Definição</b>: Caso uma tarefa apresentasse bugs ou erros por causa de dependências durante a revisão/execução da tarefa, a mesma deveria ser movida para o campo Blocked.</LI>
-  <LI><b>Experiência</b>: Bloquear algumas tarefas proporcionou que o desenvolvimento do projeto acontecesse com o mínimo de bugs e erros possíveis.</LI>
-</UL>
-
 <h3>Concluir tarefas</h3>
 <UL>
   <LI><b>Definição</b>: Caso uma tarefa não apresentasse nenhum erro durante seu período de revisões, a mesma era enviada para o campo Done.</LI>
