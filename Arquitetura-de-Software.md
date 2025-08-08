@@ -28,3 +28,6 @@
 
 <h3>C3: Diagrama de Componentes(Usuários)</h3>
 <img  alt="C3Usuarios drawio" src="https://github.com/user-attachments/assets/59817a5a-b53a-493b-8fc3-6aa028efa0a0" />
+
+<h3>C3: Diagrama de Componentes(Pagamentos)</h3>
+<img  alt="c4components" src="https://github.com/user-attachments/assets/5bf1a687-6016-4576-9219-611a4d7d28bb" />
