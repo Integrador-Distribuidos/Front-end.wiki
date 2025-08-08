@@ -3,7 +3,7 @@
 
 ***
 
-<h2>Serviço de Usuários>
+<h2>Serviço de Usuários</h2>
 <img width="608" height="463" alt="Usuários" src="https://github.com/user-attachments/assets/91da1e6d-7856-49c2-9406-27f9812763e7" />
 
 ***
