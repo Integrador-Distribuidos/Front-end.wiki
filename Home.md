@@ -1,4 +1,13 @@
-<h2>
-  <img width="50" height="50" alt="stock2sell-logo" src="https://github.com/user-attachments/assets/170d7771-9793-4015-a0e6-157090b9fa7c" />
-  Bem vindo à wiki do sistema Stock2Sell
-</h2>
+<h2>Bem vindo à wiki do sistema Stock2Sell</h2>
+
+<h3>Sobre</h3>
+<p>Stock2Sell é um ecommerce que integra múltiplos centros de estoque, distribuídos em diferentes localidades. O sistema permitirá a venda de produtos por meio de um serviço web, com envio realizado a partir dos estoques. Além disso, a plataforma oferecerá funcionalidades para o gerenciamento eficiente dos estoques.</p>
+
+<h3>Tecnologias utilizadas</h3>
+<UL>
+<LI>Backend: Django Rest Framework, FastAPI, Python</LI>
+<LI>Frontend: React / JavaScript</LI>
+<LI>Banco de Dados: PostgreSQL</LI>
+<LI>Containerização: Docker</LI>
+<LI>Mensageria: RabbitMQ</LI>
+</UL>
