@@ -10,7 +10,7 @@
 <h3>Tecnologias utilizadas</h3>
 <UL>
 <LI>Backend: Django Rest Framework, FastAPI, Python</LI>
-<LI>Frontend: React / JavaScript</LI>
+<LI>Frontend: React, JavaScript</LI>
 <LI>Banco de Dados: PostgreSQL</LI>
 <LI>Containerização: Docker</LI>
 <LI>Mensageria: RabbitMQ</LI>
