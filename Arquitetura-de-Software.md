@@ -24,10 +24,7 @@
 
 <h3>C2: Diagrama de Container</h3>
 
-<img  alt="c4container" src="https://github.com/user-attachments/assets/b80942cc-e381-4bdb-bb9b-fb2ae5d31793" />
-
+<img alt="containerc4" src="https://github.com/user-attachments/assets/86df7f06-a6d1-4f43-a03a-ae475bd4728f" />
 
 <h3>C3: Diagrama de Componentes(Usuários)</h3>
 <img  alt="C3Usuarios drawio" src="https://github.com/user-attachments/assets/59817a5a-b53a-493b-8fc3-6aa028efa0a0" />
-
-
