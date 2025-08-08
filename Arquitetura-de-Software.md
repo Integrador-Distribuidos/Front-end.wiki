@@ -3,7 +3,7 @@
 
 <h3>Nossos serviços</h3>
 <UL>
-<LI><b>Serviço de Usuários:</b> Gerencia login e cadastro de usuários pelo próprio sistema e pelo google;</LI>
+<LI><b>Serviço de Usuários:</b> Responsável pela autenticação, gerencia login e cadastro de usuários pelo próprio sistema e pelo google;</LI>
 <LI><b>Serviço de Lojas/Estoques:</b> Gerencia o cadastro de lojas, estoques, produtos, movimentações de produtos entre estoques e pedidos;</LI>
-<LI><b>Serviço de Pagamentos:</b> Responsável por criar faturas para cada pedido</LI>
+<LI><b>Serviço de Pagamentos:</b> Responsável por criar faturas para cada pedido.</LI>
 </UL>
