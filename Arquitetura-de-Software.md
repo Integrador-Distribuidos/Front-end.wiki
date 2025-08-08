@@ -31,3 +31,6 @@
 
 <h3>C3: Diagrama de Componentes(Pagamentos)</h3>
 <img  alt="c4components" src="https://github.com/user-attachments/assets/5bf1a687-6016-4576-9219-611a4d7d28bb" />
+
+<h3>C3: Diagrama de Componentes(Lojas e Estoques)</h3>
+<img alt="c4componentssas" src="https://github.com/user-attachments/assets/74705314-3c37-48ef-b9de-a690e9ed658b" />
