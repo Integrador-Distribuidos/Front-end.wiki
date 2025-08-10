@@ -40,7 +40,6 @@
 |--------------------|------------|--------------------------|--------------------------|
 | /api/invoices/  | POST, GET| Cria e lista faturas    |201, 200|
 | /api/invoices/{id}/  | GET, PUT, PATCH, DELETE| Retorna, edita e deleta faturas    |201|
-| /api/invoices-create/  | POST | Envia id da fatura ao Asaas    |201|
-| /api/invoices/get_invoice_by_order_id/  | GET| Retorna fatura por pedido    |200|
-| /api/invoices/qr-code/  | POST | Cria QRCode da fatura    |201|
+| /api/transactions/process_payment  | POST | Envia id da fatura ao Asaas    |201|
+| /api/transactions/get_qr_code  | POST | Cria QRCode da fatura    |201|
 | /api/invoices/sales_report/ | GET | Retorna relatório de vendas | 200 |
