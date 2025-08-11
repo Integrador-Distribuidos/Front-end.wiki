@@ -13,4 +13,22 @@ class OrderTotalCalculationStrategy(ABC):
     def calculate_total(self, db, order_id: int):
         pass
 ```
+
+<LI>RegularOrderTotalCalculation e DiscountedOrderTotalCalculation</LI>
+<p>São implementações concretas da estratégia. Cada uma dessas classes calcula o total de um pedido de uma maneira diferente. A classe RegularOrderTotalCalculation calcula o total normalmente, somando os subtotais dos itens do pedido, enquanto DiscountedOrderTotalCalculation aplica um desconto de 10% sobre o valor total.</p>
+
+```python
+class RegularOrderTotalCalculation(OrderTotalCalculationStrategy):
+    def calculate_total(self, db, order_id: int):
+        items = db.query(order_item.OrderItem).filter(order_item.OrderItem.id_order == order_id).all()
+        total = sum(item.subtotal for item in items)
+        return total
+
+class DiscountedOrderTotalCalculation(OrderTotalCalculationStrategy):
+    def calculate_total(self, db, order_id: int):
+        items = db.query(order_item.OrderItem).filter(order_item.OrderItem.id_order == order_id).all()
+        total = sum(item.subtotal for item in items)
+        total *= 0.90  # Aplica o desconto de 10%
+        return total
+```
 </OL>
