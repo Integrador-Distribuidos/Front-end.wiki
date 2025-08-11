@@ -52,6 +52,8 @@ def recalculate_order_total(order_id: int, db: Session, strategy: OrderTotalCalc
 ```
 
 
+***
+
 
 <LI>Aplicação:</LI>
 
