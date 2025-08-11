@@ -7,7 +7,7 @@
 <LI>Class OrderTotalCalculationStrategy (interface):</LI>
 <p>Define um contrato para o cálculo do total de um pedido. Essa classe é abstrata e exige que qualquer implementação forneça uma forma de calcular o total para um pedido específico.</p>
 
-```
+```python
 class OrderTotalCalculationStrategy(ABC):
     @abstractmethod
     def calculate_total(self, db, order_id: int):
