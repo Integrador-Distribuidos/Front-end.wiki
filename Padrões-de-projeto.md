@@ -4,7 +4,7 @@
 <p>Cada estratégia implementa apenas o cálculo do total para um tipo específico de pedido. Se surgir a necessidade de alterar ou corrigir a lógica para um tipo de cálculo, a alteração pode ser feita diretamente na classe correspondente, sem interferir nas demais partes do código</p>
 
 <OL>
-<LI>Class OrderTotalCalculationStrategy (interface):</LI>
+<LI>OrderTotalCalculationStrategy</LI>
 <p>Define um contrato para o cálculo do total de um pedido. Essa classe é abstrata e exige que qualquer implementação forneça uma forma de calcular o total para um pedido específico.</p>
 
 ```python
