@@ -44,6 +44,7 @@ def recalculate_order_total(order_id: int, db: Session, strategy: OrderTotalCalc
 ```
 
 <LI>Aplicação:</LI>
+
 ```python
 @router.delete("/api/orders/items/{id}/", status_code=status.HTTP_204_NO_CONTENT)
 def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = Depends(get_current_user)):
@@ -59,6 +60,7 @@ def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = 
     strategy = RegularOrderTotalCalculation()
     recalculate_order_total(order_id, db, strategy)
     return {"detail": "Item do pedido deletado com sucesso"}
+
 ```
 
 </OL>
