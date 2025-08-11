@@ -14,6 +14,10 @@ class OrderTotalCalculationStrategy(ABC):
         pass
 ```
 
+
+***
+
+
 <LI>RegularOrderTotalCalculation e DiscountedOrderTotalCalculation</LI>
 <p>São implementações concretas da estratégia. Cada uma dessas classes calcula o total de um pedido de uma maneira diferente. A classe RegularOrderTotalCalculation calcula o total normalmente, somando os subtotais dos itens do pedido, enquanto DiscountedOrderTotalCalculation aplica um desconto de 10% sobre o valor total.</p>
 
@@ -32,6 +36,10 @@ class DiscountedOrderTotalCalculation(OrderTotalCalculationStrategy):
         return total
 ```
 
+
+***
+
+
 <LI>recalculate_order_total</LI>
 <p>Esse método é responsável por recalcular o total de um pedido utilizando uma estratégia específica de cálculo. O método aceita uma instância da estratégia, permitindo que diferentes comportamentos de cálculo sejam aplicados.</p>
 
@@ -42,6 +50,8 @@ def recalculate_order_total(order_id: int, db: Session, strategy: OrderTotalCalc
     db_order.total_value = total_value
     db.commit()
 ```
+
+
 
 <LI>Aplicação:</LI>
 
