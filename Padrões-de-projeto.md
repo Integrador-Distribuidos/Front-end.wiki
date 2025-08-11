@@ -31,4 +31,34 @@ class DiscountedOrderTotalCalculation(OrderTotalCalculationStrategy):
         total *= 0.90  # Aplica o desconto de 10%
         return total
 ```
+
+<LI>recalculate_order_total</LI>
+<p>Esse método é responsável por recalcular o total de um pedido utilizando uma estratégia específica de cálculo. O método aceita uma instância da estratégia, permitindo que diferentes comportamentos de cálculo sejam aplicados.</p>
+
+```python
+def recalculate_order_total(order_id: int, db: Session, strategy: OrderTotalCalculationStrategy):
+    total_value = strategy.calculate_total(db, order_id)
+    db_order = db.query(order.Order).filter(order.Order.id_order == order_id).first()
+    db_order.total_value = total_value
+    db.commit()
+```
+
+<LI>Aplicação:</LI>
+```python
+@router.delete("/api/orders/items/{id}/", status_code=status.HTTP_204_NO_CONTENT)
+def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = Depends(get_current_user)):
+    item = db.query(order_item.OrderItem).filter(order_item.OrderItem.id_order_item == id).first()
+    if not item:
+        raise HTTPException(status_code=404, detail="Item do pedido não encontrado")
+
+    order_id = item.id_order
+    db.delete(item)
+    db.commit()
+
+    #strategy = DiscountedOrderTotalCalculation()
+    strategy = RegularOrderTotalCalculation()
+    recalculate_order_total(order_id, db, strategy)
+    return {"detail": "Item do pedido deletado com sucesso"}
+```
+
 </OL>
