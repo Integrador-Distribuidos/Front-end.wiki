@@ -1,5 +1,3 @@
-Claro! Vou adaptar a documentação para englobar os 3 serviços principais da plataforma (exemplo: backend, frontend e um microsserviço adicional, tipo `stock-service` ou `rabbitmq`), mostrando o CI/CD completo para eles.
-
 ---
 
 # **Documentação de CI/CD – Plataforma de Vendas com Múltiplos Estoques (3 Serviços)**
@@ -217,5 +215,3 @@ server {
 * HTTPS com Certbot para segurança.
 
 ---
-
-Se quiser posso ajudar a gerar exemplos prontos de `.env`, dockerfiles ou configuração específica para cada serviço! Quer?
