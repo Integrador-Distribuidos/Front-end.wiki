@@ -76,3 +76,57 @@ def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = 
 ```
 
 </OL>
+
+<h2>Command</h2>
+<p>O objetivo da implementação do padrão Command foi desacoplar a lógica de negócios das views, tornando o código mais modular, reutilizável, e fácil de testar. O padrão permite encapsular cada operação como um objeto independente (comando) que pode ser executado, sem a necessidade de modificar diretamente a lógica nas views.</p>
+
+<OL>
+<LI>Aplicação</LI>
+<p>A aplicação foi realizada nas funcionalidades de "tornar um usuário administrador" ```make_admin``` e "atualizar CPF" ```update_cpf```, que estavam inicialmente com a lógica diretamente nas views.</p>
+
+```python
+from rest_framework.exceptions import PermissionDenied, ValidationError
+from users_service.users.models import User
+
+class MakeAdminCommand:
+    def __init__(self, user, requester):
+        self.user = user
+        self.requester = requester
+
+    def execute(self):
+        if self.user != self.requester:
+            raise PermissionDenied("Você não pode modificar o tipo de outro usuário.")
+
+        if self.user.type != User.UserType.CLIENT:
+            raise ValidationError("Este usuário já é admin.")
+
+        self.user.type = User.UserType.ADMIN
+        self.user.save()
+        return self.user
+
+```
+
+```python
+from rest_framework.exceptions import ValidationError
+
+class UpdateCpfCommand:
+    def __init__(self, user, cpf):
+        self.user = user
+        self.cpf = cpf
+
+    def execute(self):
+        if self.user.cpf:
+            raise ValidationError("CPF já preenchido.")
+
+        if len(self.cpf) != 11:
+            raise ValidationError("CPF inválido.")
+        
+        # Lógica de atualização do CPF
+        self.user.cpf = self.cpf
+        self.user.save()
+        return self.user
+
+
+```
+
+</OL>
