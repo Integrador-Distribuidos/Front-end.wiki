@@ -82,7 +82,7 @@ def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = 
 
 <OL>
 <LI>Aplicação</LI>
-<p>A aplicação foi realizada nas funcionalidades de ``` make_admin ``` e ``` update_cpf ``` , que estavam inicialmente com a lógica diretamente nas views.</p>
+<p>A aplicação foi realizada nas funcionalidades de <stronger>make_admin</stronger> e <stronger>update_cpf</stronger> , que estavam inicialmente com a lógica diretamente nas views.</p>
 
 ```python
 from rest_framework.exceptions import PermissionDenied, ValidationError
@@ -106,6 +106,10 @@ class MakeAdminCommand:
 
 ```
 
+
+***
+
+
 ```python
 from rest_framework.exceptions import ValidationError
 
@@ -126,6 +130,38 @@ class UpdateCpfCommand:
         self.user.save()
         return self.user
 
+
+```
+
+<LI>Aplicação dos comandos na views</LI>
+
+```python
+    @action(detail=True, methods=["patch"], permission_classes=[permissions.IsAuthenticated])
+    def make_admin(self, request, pk=None):
+        user = self.get_object()
+        
+        try:
+            command = MakeAdminCommand(user, request.user)
+            updated_user = command.execute()
+        except (PermissionDenied, ValidationError) as e:
+            return Response({"detail": str(e)}, status=status.HTTP_400_BAD_REQUEST)
+
+        return Response(UserSerializer(updated_user).data, status=status.HTTP_200_OK)
+```
+
+```python
+    @action(detail=True, methods=["patch"], permission_classes=[permissions.IsAuthenticated])
+    def update_cpf(self, request, pk=None):
+        user = self.get_object()
+        cpf = request.data.get("cpf")
+
+        try:
+            command = UpdateCpfCommand(user, cpf)
+            updated_user = command.execute()
+        except ValidationError as e:
+            return Response({"detail": str(e)}, status=status.HTTP_400_BAD_REQUEST)
+
+        return Response({"detail": "CPF atualizado com sucesso!"}, status=status.HTTP_200_OK)
 
 ```
 
