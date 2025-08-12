@@ -21,9 +21,9 @@ Garantir que os três serviços principais do projeto sejam construídos, testad
 
 ## **3. Serviços Abrangidos**
 
-1. **backend** — API Django REST ou FastAPI.
-2. **frontend** — Aplicação React.
-3. **stock-service** (ou outro microsserviço) — serviço adicional, ex: gestão de estoques ou RabbitMQ para mensageria.
+1. **users-service** API Django REST
+2. **payments-service** API Django REST
+3. **stocks-service** FastAPI
 
 ---
 
