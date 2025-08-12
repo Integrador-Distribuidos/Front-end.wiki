@@ -81,7 +81,7 @@ def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = 
 <p>O objetivo da implementação do padrão Command foi desacoplar a lógica de negócios das views, tornando o código mais modular, reutilizável, e fácil de testar. O padrão permite encapsular cada operação como um objeto independente (comando) que pode ser executado, sem a necessidade de modificar diretamente a lógica nas views.</p>
 
 <OL>
-<LI>Aplicação</LI>
+<LI>Utilização</LI>
 <p>A aplicação foi realizada nas funcionalidades de <stronger>make_admin</stronger> e <stronger>update_cpf</stronger> , que estavam inicialmente com a lógica diretamente nas views.</p>
 
 ```python
@@ -148,6 +148,10 @@ class UpdateCpfCommand:
 
         return Response(UserSerializer(updated_user).data, status=status.HTTP_200_OK)
 ```
+
+
+***
+
 
 ```python
     @action(detail=True, methods=["patch"], permission_classes=[permissions.IsAuthenticated])
