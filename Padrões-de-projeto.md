@@ -82,7 +82,7 @@ def delete_order_item(id: int, db: Session = Depends(get_db), user_data: dict = 
 
 <OL>
 <LI>Aplicação</LI>
-<p>A aplicação foi realizada nas funcionalidades de "tornar um usuário administrador" ```make_admin``` e "atualizar CPF" ```update_cpf```, que estavam inicialmente com a lógica diretamente nas views.</p>
+<p>A aplicação foi realizada nas funcionalidades de ```make_admin``` e ```update_cpf``` , que estavam inicialmente com a lógica diretamente nas views.</p>
 
 ```python
 from rest_framework.exceptions import PermissionDenied, ValidationError
